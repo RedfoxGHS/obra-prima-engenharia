@@ -1,0 +1,93 @@
+{
+  "projetos": [
+    {
+      "titulo": "Projeto de residência contemporânea",
+      "status": "projetos",
+      "categoria": "Projeto arquitetônico",
+      "local": "Taubaté e região",
+      "descricao": "Casa em dois pavimentos com garagem no subsolo, pé-direito duplo e fachada em vidro e madeira. O projeto completo inclui arquitetônico, interiores e projeto legal para aprovação na prefeitura, além de consultoria para o financiamento.",
+      "fotos": [
+        "img/trabalhos/residencia/01.jpg",
+        "img/trabalhos/residencia/02.jpg",
+        "img/trabalhos/residencia/03.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/Cu0SsNesVFA/"
+    },
+    {
+      "titulo": "Vistoria de recebimento de imóvel novo",
+      "status": "vistorias",
+      "categoria": "Vistoria",
+      "local": "Apartamentos e casas novas",
+      "descricao": "Antes de pegar as chaves, a vistoria confere acabamentos, instalações, esquadrias, impermeabilização e tudo o que a construtora precisa corrigir. Você recebe um relatório técnico para cobrar os reparos ainda na entrega e evitar dor de cabeça depois.",
+      "fotos": [
+        "img/trabalhos/recebimento/01.jpg",
+        "img/trabalhos/recebimento/02.jpg",
+        "img/trabalhos/recebimento/03.jpg",
+        "img/trabalhos/recebimento/04.jpg",
+        "img/trabalhos/recebimento/05.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/DWQNDoFDQaY/"
+    },
+    {
+      "titulo": "Inspeção predial (NBR 16747)",
+      "status": "vistorias",
+      "categoria": "Laudo técnico",
+      "local": "Condomínios, casas e comércios",
+      "descricao": "Avaliação da saúde da edificação: fissuras, infiltrações, estrutura, fachada e sistemas prediais. O laudo segue a NBR 16747 e classifica cada problema por prioridade, com orientação de manutenção.",
+      "fotos": [
+        "img/trabalhos/inspecao/01.jpg",
+        "img/trabalhos/inspecao/02.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/Cu4PbFbuH87/"
+    },
+    {
+      "titulo": "Vistoria cautelar de vizinhança",
+      "status": "vistorias",
+      "categoria": "Vistoria",
+      "local": "Antes de construir ou reformar",
+      "descricao": "Registro técnico do estado dos imóveis vizinhos antes do início da obra. Protege quem constrói e quem mora ao lado, e evita discussões sobre trincas e danos que já existiam.",
+      "fotos": [
+        "img/trabalhos/vizinhanca/01.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/CuiUoyCM47g/"
+    },
+    {
+      "titulo": "Regularização de imóveis em Taubaté",
+      "status": "regularizacao",
+      "categoria": "Regularização",
+      "local": "Taubaté-SP",
+      "descricao": "Regularização de construções e ampliações na prefeitura, no cartório e na Receita: levantamento, projeto, aprovação e acompanhamento do processo até o imóvel ficar em dia e pronto para vender ou financiar.",
+      "fotos": [
+        "img/trabalhos/regularizacao/01.jpg",
+        "img/trabalhos/regularizacao/02.jpg",
+        "img/trabalhos/regularizacao/03.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/DWQcjWAjV4N/"
+    },
+    {
+      "titulo": "Construção e reformas",
+      "status": "obras",
+      "categoria": "Obras",
+      "local": "Taubaté e região",
+      "descricao": "Do planejamento à execução: orçamento, cronograma, gerenciamento da obra e as autorizações necessárias, inclusive para reformas em apartamento.",
+      "fotos": [
+        "img/trabalhos/obras/01.jpg",
+        "img/trabalhos/obras/02.jpg",
+        "img/trabalhos/obras/03.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/DWQboNIjWyu/"
+    },
+    {
+      "titulo": "Levantamento topográfico",
+      "status": "topografia",
+      "categoria": "Topografia",
+      "local": "Terrenos e áreas rurais",
+      "descricao": "Levantamento planimétrico, planialtimétrico e altimétrico e georreferenciamento. É a base para o projeto, para unificar ou desmembrar lotes e para a regularização do terreno.",
+      "fotos": [
+        "img/trabalhos/topografia/01.jpg",
+        "img/trabalhos/topografia/02.jpg"
+      ],
+      "instagram": "https://www.instagram.com/ferreira.engarq/p/DSYktX-Dc5M/"
+    }
+  ]
+}

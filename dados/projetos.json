@@ -1,0 +1,153 @@
+{
+  "projetos": [
+    {
+      "titulo": "Revitalização de deck de piscina",
+      "status": "concluido",
+      "categoria": "Áreas de lazer",
+      "local": "Cond. Miguel Maurício · Ubatuba-SP",
+      "ano": "2026",
+      "descricao": "Recuperação completa do deck de madeira da piscina, castigado por sol, maresia e umidade: limpeza, lixamento, tratamento e aplicação de proteção. Mais segurança contra escorregões, mais vida útil e a área de lazer valorizada.",
+      "fotos": [
+        "img/obras/deck-ubatuba/01.webp",
+        "img/obras/deck-ubatuba/02.webp",
+        "img/obras/deck-ubatuba/03.webp",
+        "img/obras/deck-ubatuba/04.webp",
+        "img/obras/deck-ubatuba/05.webp",
+        "img/obras/deck-ubatuba/06.webp",
+        "img/obras/deck-ubatuba/07.webp",
+        "img/obras/deck-ubatuba/08.webp",
+        "img/obras/deck-ubatuba/09.webp",
+        "img/obras/deck-ubatuba/10.webp",
+        "img/obras/deck-ubatuba/11.webp",
+        "img/obras/deck-ubatuba/12.webp",
+        "img/obras/deck-ubatuba/13.webp",
+        "img/obras/deck-ubatuba/14.webp",
+        "img/obras/deck-ubatuba/15.webp",
+        "img/obras/deck-ubatuba/16.webp"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DV7bvbaDd8b/",
+      "desenho": "deck"
+    },
+    {
+      "titulo": "Demarcação viária do condomínio",
+      "status": "concluido",
+      "categoria": "Sinalização viária",
+      "local": "Cond. Eldorado · São José dos Campos-SP",
+      "ano": "2025",
+      "descricao": "Pintura de faixas de pedestre, sinalização de PARE e marcações de piso nas vias internas do condomínio, deixando o trânsito de moradores e visitantes mais organizado e seguro.",
+      "fotos": [
+        "img/obras/viaria-eldorado/01.webp",
+        "img/obras/viaria-eldorado/02.webp",
+        "img/obras/viaria-eldorado/03.webp",
+        "img/obras/viaria-eldorado/04.webp",
+        "img/obras/viaria-eldorado/05.webp",
+        "img/obras/viaria-eldorado/06.webp",
+        "img/obras/viaria-eldorado/07.webp",
+        "img/obras/viaria-eldorado/08.webp",
+        "img/obras/viaria-eldorado/09.jpg"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DRrsDU4jWom/",
+      "desenho": "viaria"
+    },
+    {
+      "titulo": "Inspeção de caixas de esgoto e gordura",
+      "status": "concluido",
+      "categoria": "Inspeção predial",
+      "local": "Cond. Costa Azul · Ubatuba-SP",
+      "ano": "2025",
+      "descricao": "Inspeção de todas as caixas de esgoto e de gordura do condomínio para identificar entupimentos, danos e pontos de atenção, com orientação para a manutenção preventiva.",
+      "fotos": [
+        "img/obras/esgoto-costa-azul/01.jpg",
+        "img/obras/esgoto-costa-azul/02.webp",
+        "img/obras/esgoto-costa-azul/03.webp"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DP5Gny7jelo/",
+      "desenho": "inspecao"
+    },
+    {
+      "titulo": "Troca de piso em apartamento",
+      "status": "concluido",
+      "categoria": "Reformas",
+      "local": "Apartamento residencial",
+      "ano": "2025",
+      "descricao": "Demolição do piso antigo e preparação da base para o novo revestimento, com controle de entulho e cuidado com as áreas comuns do prédio.",
+      "fotos": [
+        "img/obras/troca-piso/01.jpg"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/reel/DP5Fju-DTl9/",
+      "desenho": "reforma"
+    },
+    {
+      "titulo": "Pintura de fachada e drenagem do estacionamento",
+      "status": "futuro",
+      "categoria": "Fachadas",
+      "local": "Condomínio · Ubatuba-SP",
+      "ano": "2026",
+      "descricao": "Visita técnica feita para orçar a pintura da fachada e resolver o problema de drenagem do estacionamento, que acumula água em dias de chuva.",
+      "fotos": [
+        "img/obras/fachada-drenagem-ubatuba/01.webp",
+        "img/obras/fachada-drenagem-ubatuba/02.webp",
+        "img/obras/fachada-drenagem-ubatuba/03.webp",
+        "img/obras/fachada-drenagem-ubatuba/04.webp",
+        "img/obras/fachada-drenagem-ubatuba/05.webp",
+        "img/obras/fachada-drenagem-ubatuba/06.webp"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DVzl-D4jatg/",
+      "desenho": "fachada"
+    },
+    {
+      "titulo": "Pintura viária e reforma do muro",
+      "status": "futuro",
+      "categoria": "Sinalização viária",
+      "local": "Cond. Quintas das Flores · São José dos Campos-SP",
+      "ano": "2025",
+      "descricao": "Visita para orçamento de pintura viária completa e reforma do muro de divisa do condomínio. Levantamento fotográfico das vias, vagas e de toda a extensão do muro.",
+      "fotos": [
+        "img/obras/quintas-das-flores/01.webp",
+        "img/obras/quintas-das-flores/02.webp",
+        "img/obras/quintas-das-flores/03.webp",
+        "img/obras/quintas-das-flores/04.webp",
+        "img/obras/quintas-das-flores/05.webp",
+        "img/obras/quintas-das-flores/06.webp",
+        "img/obras/quintas-das-flores/07.webp",
+        "img/obras/quintas-das-flores/08.jpg",
+        "img/obras/quintas-das-flores/09.webp",
+        "img/obras/quintas-das-flores/10.webp",
+        "img/obras/quintas-das-flores/11.webp",
+        "img/obras/quintas-das-flores/12.webp",
+        "img/obras/quintas-das-flores/13.webp",
+        "img/obras/quintas-das-flores/14.webp",
+        "img/obras/quintas-das-flores/15.webp",
+        "img/obras/quintas-das-flores/16.webp",
+        "img/obras/quintas-das-flores/17.webp",
+        "img/obras/quintas-das-flores/18.webp",
+        "img/obras/quintas-das-flores/19.webp"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DKf2yCPP0Jm/",
+      "desenho": "viaria"
+    },
+    {
+      "titulo": "Reforma e pintura dos halls de 18 blocos",
+      "status": "futuro",
+      "categoria": "Reformas",
+      "local": "Condomínio · São José dos Campos-SP",
+      "ano": "2025",
+      "descricao": "Visita para orçamento de reforma e pintura interna dos halls de entrada e escadas de 18 blocos residenciais.",
+      "fotos": [
+        "img/obras/halls-18-blocos/01.webp",
+        "img/obras/halls-18-blocos/02.webp",
+        "img/obras/halls-18-blocos/03.webp",
+        "img/obras/halls-18-blocos/04.webp",
+        "img/obras/halls-18-blocos/05.webp",
+        "img/obras/halls-18-blocos/06.webp",
+        "img/obras/halls-18-blocos/07.webp",
+        "img/obras/halls-18-blocos/08.webp",
+        "img/obras/halls-18-blocos/09.webp",
+        "img/obras/halls-18-blocos/10.webp",
+        "img/obras/halls-18-blocos/11.webp"
+      ],
+      "instagram": "https://www.instagram.com/obraprimaeng/p/DKS_JrRP-r-/",
+      "desenho": "reforma"
+    }
+  ]
+}

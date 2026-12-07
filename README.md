@@ -12,13 +12,19 @@ e se linkam pelo rodapé.
 
 ## Como editar o conteúdo
 
-Cada página tem o seu `dados.js`: **`js/dados.js`** (Obra Prima) e **`ferreira/js/dados.js`** (Ferreira & Ferreira).
+O jeito fácil é o painel do **Pages CMS** (https://app.pagescms.org), configurado em `.pages.yml`:
+obras/trabalhos, fotos, depoimentos e contatos das duas empresas, por formulário, inclusive no celular.
+Cada vez que se salva no painel, o site se atualiza sozinho em 1 ou 2 minutos.
 
-- `PERFIL`: nome, CREA/CAU, região, WhatsApp, e-mail e Instagram. Campo vazio (`""`) some do site sozinho.
-- `PROJETOS`: os cards da galeria. Na Obra Prima, `status` é `"concluido"`, `"andamento"` ou `"futuro"`;
+Por baixo, o conteúdo fica em JSON, um conjunto por página (`dados/` e `ferreira/dados/`):
+
+- `perfil.json`: nome, CREA/CAU, região, WhatsApp, e-mail e Instagram. Campo vazio some do site sozinho.
+- `projetos.json`: os cards da galeria. Na Obra Prima, `status` é `"concluido"`, `"andamento"` ou `"futuro"`;
   na Ferreira, é a área (`projetos`, `vistorias`, `regularizacao`, `obras`, `topografia`).
   `fotos` é a lista de imagens (a primeira vira a capa) e `instagram` o link do post.
-- `DEPOIMENTOS`: só aparecem no site quando a lista tiver pelo menos um.
+- `depoimentos.json`: só aparecem no site quando a lista tiver pelo menos um.
+
+Os `js/dados.js` guardam só textos fixos que o painel não edita.
 
 As fotos vieram dos posts do Instagram de cada empresa:
 `img/obras/` e `img/equipe/` (Obra Prima) e `ferreira/img/` (Ferreira & Ferreira).

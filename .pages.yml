@@ -1,0 +1,223 @@
+# Painel de edição do site (Pages CMS: https://app.pagescms.org)
+# Cada página tem os seus arquivos em dados/ e as suas fotos em img/.
+
+media:
+  - name: fotos-obra-prima
+    label: Fotos · Obra Prima
+    icon: Image01
+    input: img
+    output: img
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+  - name: fotos-ferreira
+    label: Fotos · Ferreira & Ferreira
+    icon: Image01
+    input: ferreira/img
+    output: img
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+
+content:
+  # ---------------------------------------------------------------- Obra Prima
+  - name: obra-prima
+    label: Obra Prima Engenharia
+    type: group
+    items:
+      - name: obra-prima-obras
+        label: Obras
+        icon: Building03
+        type: file
+        path: dados/projetos.json
+        fields:
+          - name: projetos
+            label: Obras
+            type: object
+            list: true
+            description: A primeira da lista aparece primeiro no site. Arraste para mudar a ordem.
+            fields:
+              - name: titulo
+                label: Título
+                type: string
+                required: true
+              - name: status
+                label: Situação
+                type: select
+                required: true
+                options:
+                  values:
+                    - { value: concluido, label: Concluída }
+                    - { value: andamento, label: Em andamento }
+                    - { value: futuro, label: Próxima }
+              - name: categoria
+                label: Categoria
+                type: string
+                description: "Ex.: Reformas, Fachadas, Sinalização viária, Inspeção predial"
+              - name: local
+                label: Local
+                type: string
+                description: "Ex.: Cond. Costa Azul · Ubatuba-SP"
+              - name: ano
+                label: Ano
+                type: string
+              - name: progresso
+                label: Andamento (%)
+                type: number
+                description: Só para obras **em andamento**. De 0 a 100. Mostra uma barra de progresso.
+              - name: descricao
+                label: Descrição
+                type: text
+              - name: fotos
+                label: Fotos
+                type: image
+                description: A primeira foto vira a capa do card. Arraste para mudar a ordem.
+                options:
+                  media: fotos-obra-prima
+                  path: img/obras
+                  multiple: true
+                  unique: true
+              - name: instagram
+                label: Link do post no Instagram
+                type: string
+                description: Opcional. Cole o link do post sobre esta obra.
+              - name: desenho
+                label: Ilustração (quando não tiver foto)
+                type: select
+                options:
+                  values:
+                    - { value: reforma, label: Reforma }
+                    - { value: fachada, label: Fachada }
+                    - { value: viaria, label: Sinalização viária }
+                    - { value: inspecao, label: Inspeção }
+                    - { value: deck, label: Deck }
+
+      - name: obra-prima-depoimentos
+        label: Depoimentos
+        icon: Comment01
+        type: file
+        path: dados/depoimentos.json
+        fields:
+          - name: depoimentos
+            label: Depoimentos de clientes
+            type: object
+            list: true
+            description: Enquanto não houver nenhum, a seção de depoimentos fica escondida no site.
+            fields:
+              - { name: texto, label: Depoimento, type: text, required: true }
+              - { name: autor, label: "Quem disse (ex.: Maria, síndica)", type: string }
+              - { name: projeto, label: Obra ou condomínio, type: string }
+
+      - name: obra-prima-contatos
+        label: Contatos
+        icon: Call
+        type: file
+        path: dados/perfil.json
+        fields:
+          - { name: empresa, label: Nome da empresa, type: string }
+          - { name: empresaSub, label: Complemento do nome, type: string }
+          - { name: responsavel, label: Responsável técnico, type: string }
+          - { name: titulo, label: Cargo do responsável, type: string }
+          - { name: crea, label: CREA, type: string }
+          - { name: regiao, label: Região atendida, type: string }
+          - name: whatsapp
+            label: WhatsApp
+            type: string
+            description: Só números, com 55 e DDD. Ex.:5512999999999
+          - { name: email, label: E-mail, type: string }
+          - { name: instagram, label: Instagram (sem @), type: string }
+
+  # ------------------------------------------------------- Ferreira & Ferreira
+  - name: ferreira
+    label: Ferreira & Ferreira
+    type: group
+    items:
+      - name: ferreira-trabalhos
+        label: Trabalhos
+        icon: Building03
+        type: file
+        path: ferreira/dados/projetos.json
+        fields:
+          - name: projetos
+            label: Trabalhos
+            type: object
+            list: true
+            description: O primeiro da lista aparece primeiro no site. Arraste para mudar a ordem.
+            fields:
+              - name: titulo
+                label: Título
+                type: string
+                required: true
+              - name: status
+                label: Área
+                type: select
+                required: true
+                options:
+                  values:
+                    - { value: projetos, label: Projetos }
+                    - { value: vistorias, label: Vistorias e laudos }
+                    - { value: regularizacao, label: Regularização }
+                    - { value: obras, label: Obras e reformas }
+                    - { value: topografia, label: Topografia }
+              - name: categoria
+                label: Categoria
+                type: string
+                description: "Ex.: Projeto arquitetônico, Vistoria, Laudo técnico"
+              - name: local
+                label: Local
+                type: string
+              - name: ano
+                label: Ano
+                type: string
+              - name: descricao
+                label: Descrição
+                type: text
+              - name: fotos
+                label: Fotos
+                type: image
+                description: A primeira foto vira a capa do card. Arraste para mudar a ordem.
+                options:
+                  media: fotos-ferreira
+                  path: ferreira/img/trabalhos
+                  multiple: true
+                  unique: true
+              - name: instagram
+                label: Link do post no Instagram
+                type: string
+                description: Opcional. Cole o link do post sobre este trabalho.
+
+      - name: ferreira-depoimentos
+        label: Depoimentos
+        icon: Comment01
+        type: file
+        path: ferreira/dados/depoimentos.json
+        fields:
+          - name: depoimentos
+            label: Depoimentos de clientes
+            type: object
+            list: true
+            description: Enquanto não houver nenhum, a seção de depoimentos fica escondida no site.
+            fields:
+              - { name: texto, label: Depoimento, type: text, required: true }
+              - { name: autor, label: "Quem disse (ex.: João, cliente)", type: string }
+              - { name: projeto, label: Serviço, type: string }
+
+      - name: ferreira-contatos
+        label: Contatos
+        icon: Call
+        type: file
+        path: ferreira/dados/perfil.json
+        fields:
+          - { name: empresa, label: Nome da empresa, type: string }
+          - { name: empresaSub, label: Complemento do nome, type: string }
+          - { name: responsavel, label: Responsável técnico, type: string }
+          - { name: crea, label: CREA, type: string }
+          - { name: cau, label: CAU, type: string }
+          - { name: regiao, label: Região atendida, type: string }
+          - name: whatsapp
+            label: WhatsApp principal
+            type: string
+            description: Só números, com 55 e DDD. Ex.:5512999999999
+          - { name: whatsapp2, label: "Segundo WhatsApp (como aparece no site, ex.: (12) 99100-8167)", type: string }
+          - { name: email, label: E-mail, type: string }
+          - { name: instagram, label: Instagram (sem @), type: string }

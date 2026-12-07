@@ -1,7 +1,26 @@
 /* Comportamento compartilhado pelas páginas (Obra Prima e Ferreira & Ferreira).
-   Cada página define PERFIL, PROJETOS e DEPOIMENTOS no seu dados.js. */
-(() => {
+   O conteúdo vem de dados/perfil.json, dados/projetos.json e dados/depoimentos.json
+   (relativos à página), editados pelo painel do Pages CMS. */
+(async () => {
   "use strict";
+
+  const carregar = async (arquivo, padrao) => {
+    try {
+      const r = await fetch(`dados/${arquivo}`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } catch (e) {
+      console.warn(`Não consegui carregar dados/${arquivo}:`, e);
+      return padrao;
+    }
+  };
+  const [PERFIL, dadosProjetos, dadosDepoimentos] = await Promise.all([
+    carregar("perfil.json", {}),
+    carregar("projetos.json", { projetos: [] }),
+    carregar("depoimentos.json", { depoimentos: [] }),
+  ]);
+  const PROJETOS = (dadosProjetos.projetos || []).filter((p) => p && p.titulo);
+  const DEPOIMENTOS = (dadosDepoimentos.depoimentos || []).filter((d) => d && d.texto);
 
   const STATUS = {
     concluido: "Concluída",
@@ -15,13 +34,14 @@
     String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   /* ---------- Dados do perfil ---------- */
-  const tel = PERFIL.whatsapp.replace(/\D/g, "");
+  const tel = String(PERFIL.whatsapp || "").replace(/\D/g, "");
+  const insta = String(PERFIL.instagram || "").replace(/^@/, "");
   const local = tel.replace(/^55/, "");
   const perfil = {
     ...PERFIL,
     whatsappFormatado:
       local.length >= 10 ? `(${local.slice(0, 2)}) ${local.slice(2, -4)}-${local.slice(-4)}` : PERFIL.whatsapp,
-    instagramArroba: "@" + PERFIL.instagram.replace(/^@/, ""),
+    instagramArroba: insta ? "@" + insta : "",
   };
   document.querySelectorAll("[data-perfil]").forEach((el) => {
     const v = perfil[el.dataset.perfil];
@@ -33,7 +53,7 @@
 
   const links = {
     whatsapp: `https://wa.me/${tel}`,
-    instagram: `https://www.instagram.com/${PERFIL.instagram.replace(/^@/, "")}/`,
+    instagram: `https://www.instagram.com/${insta}/`,
     email: `mailto:${PERFIL.email}`,
   };
   document.querySelectorAll("[data-link]").forEach((a) => (a.href = links[a.dataset.link]));
@@ -59,7 +79,10 @@
         <g transform="translate(0 25)" fill="none" style="stroke:var(--ilu-linha)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${desenho}</g>
       </svg>`;
   }
-  const fotosDe = (p) => (p.fotos && p.fotos.length ? p.fotos : p.imagem ? [p.imagem] : []);
+  const fotosDe = (p) => {
+    const f = (Array.isArray(p.fotos) ? p.fotos : [p.fotos, p.imagem]).filter(Boolean);
+    return f;
+  };
   const capa = (p, id) => {
     const f = fotosDe(p);
     return f.length ? `<img src="${esc(f[0])}" alt="${esc(p.titulo)}" loading="lazy" />` : ilustracao(p, id);
@@ -84,7 +107,7 @@
       <button class="projeto" data-index="${i}" style="animation-delay:${n * 60}ms">
         <div class="projeto__img">
           ${capa(p, i)}
-          <span class="status status--${p.status}">${STATUS[p.status]}</span>
+          <span class="status status--${esc(p.status)}">${esc(STATUS[p.status] || "")}</span>
           ${nFotos > 1 ? `<span class="projeto__fotos">${ICONE_FOTOS}${nFotos} fotos</span>` : ""}
         </div>
         <div class="projeto__body">
@@ -156,9 +179,9 @@
     mostrarFoto(0);
     const st = document.getElementById("modalStatus");
     st.className = `status status--${p.status}`;
-    st.textContent = STATUS[p.status] + (p.status === "andamento" && p.progresso != null ? ` · ${p.progresso}%` : "");
+    st.textContent = (STATUS[p.status] || "") + (p.status === "andamento" && p.progresso != null ? ` · ${p.progresso}%` : "");
     document.getElementById("modalTitulo").textContent = p.titulo;
-    document.getElementById("modalDescricao").textContent = p.descricao;
+    document.getElementById("modalDescricao").textContent = p.descricao || "";
     document.getElementById("modalFicha").innerHTML = [
       ["Categoria", p.categoria],
       ["Local", p.local],
