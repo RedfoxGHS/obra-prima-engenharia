@@ -13,14 +13,21 @@ const PERFIL = {
   whatsapp: "5512992490707", // só números: 55 + DDD + número
   email: "", // ex.: "contato@obraprimaeng.com.br"
   instagram: "obraprimaeng",
-  instagramResponsavel: "samuelferreira.eng",
 };
+
+/* Gera a lista de fotos de uma pasta: fotos("deck-ubatuba", 16) -> 01.webp … 16.webp
+   "jpg" lista os números que estão em .jpg (capas de vídeo). */
+const fotos = (pasta, n, jpg = []) =>
+  Array.from({ length: n }, (_, k) => {
+    const num = k + 1;
+    return `img/obras/${pasta}/${String(num).padStart(2, "0")}.${jpg.includes(num) ? "jpg" : "webp"}`;
+  });
 
 /*
   status: "concluido" | "andamento" | "futuro"
   progresso: 0 a 100 (só para "andamento", opcional)
-  imagem: caminho opcional, ex.: "img/projetos/deck-ubatuba.jpg"
-          (vazio = aparece uma ilustração técnica no lugar)
+  fotos: lista de imagens (a primeira é a capa). Sem fotos, aparece uma ilustração técnica.
+  desenho: ilustração usada quando não há foto: deck | viaria | inspecao | reforma | fachada
   instagram: link opcional para o post da obra
 */
 const PROJETOS = [
@@ -32,7 +39,8 @@ const PROJETOS = [
     ano: "2026",
     descricao:
       "Recuperação completa do deck de madeira da piscina, castigado por sol, maresia e umidade: limpeza, lixamento, tratamento e aplicação de proteção. Mais segurança contra escorregões, mais vida útil e a área de lazer valorizada.",
-    imagem: "",
+    fotos: fotos("deck-ubatuba", 16),
+    desenho: "deck",
     instagram: "https://www.instagram.com/obraprimaeng/p/DV7bvbaDd8b/",
   },
   {
@@ -42,8 +50,9 @@ const PROJETOS = [
     local: "Cond. Eldorado · São José dos Campos-SP",
     ano: "2025",
     descricao:
-      "Pintura de faixas de pedestre, setas de fluxo, vagas e sinalização de piso nas vias internas do condomínio, deixando o trânsito de moradores e visitantes mais organizado e seguro.",
-    imagem: "",
+      "Pintura de faixas de pedestre, sinalização de PARE e marcações de piso nas vias internas do condomínio, deixando o trânsito de moradores e visitantes mais organizado e seguro.",
+    fotos: fotos("viaria-eldorado", 9, [9]),
+    desenho: "viaria",
     instagram: "https://www.instagram.com/obraprimaeng/p/DRrsDU4jWom/",
   },
   {
@@ -54,7 +63,8 @@ const PROJETOS = [
     ano: "2025",
     descricao:
       "Inspeção de todas as caixas de esgoto e de gordura do condomínio para identificar entupimentos, danos e pontos de atenção, com orientação para a manutenção preventiva.",
-    imagem: "",
+    fotos: fotos("esgoto-costa-azul", 3, [1]),
+    desenho: "inspecao",
     instagram: "https://www.instagram.com/obraprimaeng/p/DP5Gny7jelo/",
   },
   {
@@ -65,7 +75,8 @@ const PROJETOS = [
     ano: "2025",
     descricao:
       "Demolição do piso antigo e preparação da base para o novo revestimento, com controle de entulho e cuidado com as áreas comuns do prédio.",
-    imagem: "",
+    fotos: fotos("troca-piso", 1, [1]),
+    desenho: "reforma",
     instagram: "https://www.instagram.com/obraprimaeng/reel/DP5Fju-DTl9/",
   },
   {
@@ -76,7 +87,8 @@ const PROJETOS = [
     ano: "2026",
     descricao:
       "Visita técnica feita para orçar a pintura da fachada e resolver o problema de drenagem do estacionamento, que acumula água em dias de chuva.",
-    imagem: "",
+    fotos: fotos("fachada-drenagem-ubatuba", 6),
+    desenho: "fachada",
     instagram: "https://www.instagram.com/obraprimaeng/p/DVzl-D4jatg/",
   },
   {
@@ -86,8 +98,9 @@ const PROJETOS = [
     local: "Cond. Quintas das Flores · São José dos Campos-SP",
     ano: "2025",
     descricao:
-      "Visita para orçamento de pintura viária completa e reforma do muro de divisa do condomínio.",
-    imagem: "",
+      "Visita para orçamento de pintura viária completa e reforma do muro de divisa do condomínio. Levantamento fotográfico das vias, vagas e de toda a extensão do muro.",
+    fotos: fotos("quintas-das-flores", 19, [8]),
+    desenho: "viaria",
     instagram: "https://www.instagram.com/obraprimaeng/p/DKf2yCPP0Jm/",
   },
   {
@@ -97,8 +110,9 @@ const PROJETOS = [
     local: "Condomínio · São José dos Campos-SP",
     ano: "2025",
     descricao:
-      "Visita para orçamento de reforma e pintura interna dos halls de entrada de 18 blocos residenciais.",
-    imagem: "",
+      "Visita para orçamento de reforma e pintura interna dos halls de entrada e escadas de 18 blocos residenciais.",
+    fotos: fotos("halls-18-blocos", 11),
+    desenho: "reforma",
     instagram: "https://www.instagram.com/obraprimaeng/p/DKS_JrRP-r-/",
   },
 ];
@@ -107,3 +121,8 @@ const PROJETOS = [
    a seção de depoimentos não aparece no site. Exemplo:
    { texto: "…", autor: "Fulano, síndico", projeto: "Cond. Tal" } */
 const DEPOIMENTOS = [];
+
+const MENSAGENS_VAZIO = {
+  andamento:
+    "Nenhuma obra em execução neste momento. Agende sua visita técnica e a próxima pode ser a do seu condomínio.",
+};

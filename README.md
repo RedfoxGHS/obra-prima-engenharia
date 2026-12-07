@@ -1,20 +1,27 @@
-# Obra Prima Engenharia — Landing page
+# Samuel Ferreira — sites de engenharia
 
-Site/portfólio da **Obra Prima Engenharia** (manutenção condominial, laudos e inspeções).
-HTML, CSS e JavaScript puros, sem build: dá para hospedar em qualquer lugar (GitHub Pages, Netlify, Vercel).
+Dois sites estáticos (HTML, CSS e JavaScript puros, sem build) no mesmo repositório:
+
+| Página | Endereço | Estilo |
+| --- | --- | --- |
+| **Obra Prima Engenharia** (manutenção condominial, laudos e inspeções) | `/` | escuro, laranja e cromado, como a logo |
+| **Ferreira & Ferreira Engenharia e Arquitetura** (projetos, regularização, vistorias, obras) | `/ferreira/` | claro, azul e prata, como o monograma "FF" |
+
+As duas compartilham o comportamento em `js/main.js` (filtros, galeria de fotos, formulário que abre o WhatsApp)
+e se linkam pelo rodapé.
 
 ## Como editar o conteúdo
 
-Quase tudo fica em **`js/dados.js`**:
+Cada página tem o seu `dados.js`: **`js/dados.js`** (Obra Prima) e **`ferreira/js/dados.js`** (Ferreira & Ferreira).
 
-- `PERFIL`: nome, responsável técnico, CREA, região, WhatsApp, e-mail e Instagram.
-  Campo vazio (`""`) some do site sozinho.
-- `PROJETOS`: as obras. `status` pode ser `"concluido"`, `"andamento"` ou `"futuro"`.
-  Para obras em andamento, `progresso` (0–100) mostra uma barra de andamento.
-  Para usar foto real, salve em `img/projetos/` e preencha `imagem: "img/projetos/arquivo.jpg"`.
+- `PERFIL`: nome, CREA/CAU, região, WhatsApp, e-mail e Instagram. Campo vazio (`""`) some do site sozinho.
+- `PROJETOS`: os cards da galeria. Na Obra Prima, `status` é `"concluido"`, `"andamento"` ou `"futuro"`;
+  na Ferreira, é a área (`projetos`, `vistorias`, `regularizacao`, `obras`, `topografia`).
+  `fotos` é a lista de imagens (a primeira vira a capa) e `instagram` o link do post.
 - `DEPOIMENTOS`: só aparecem no site quando a lista tiver pelo menos um.
 
-Foto do engenheiro: veja o comentário na seção "Sobre" do `index.html`.
+As fotos vieram dos posts do Instagram de cada empresa:
+`img/obras/` e `img/equipe/` (Obra Prima) e `ferreira/img/` (Ferreira & Ferreira).
 
 ## Rodar localmente
 
@@ -22,13 +29,14 @@ Foto do engenheiro: veja o comentário na seção "Sobre" do `index.html`.
 npx http-server -p 5500 -c-1
 ```
 
-Depois abra http://localhost:5500.
+Depois abra http://localhost:5500 e http://localhost:5500/ferreira/.
 
 ## Estrutura
 
 ```
-index.html      página
-css/style.css   estilos
-js/dados.js     conteúdo editável
-js/main.js      comportamento (filtros, modal, formulário → WhatsApp)
+index.html, css/, js/dados.js     Obra Prima
+ferreira/index.html, css/, js/    Ferreira & Ferreira
+js/main.js                        comportamento compartilhado
+img/                              logo e fotos da Obra Prima
+ferreira/img/                     monograma, equipe e trabalhos da Ferreira
 ```

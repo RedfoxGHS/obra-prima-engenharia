@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferreira & Ferreira — Engenharia e Arquitetura em Taubaté</title>
+  <meta name="description" content="Ferreira & Ferreira Engenharia e Arquitetura: projetos, interiores, regularização de imóveis, vistorias, laudos técnicos, construção e reformas, topografia e georreferenciamento em Taubaté e região." />
+  <meta name="theme-color" content="#2d4b8e" />
+  <meta property="og:title" content="Ferreira & Ferreira — Engenharia e Arquitetura" />
+  <meta property="og:description" content="Projetos, regularização, vistorias, laudos e obras em Taubaté e região." />
+  <meta property="og:image" content="img/cartao.jpg" />
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Monograma FF (reutilizado pelo <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ff" viewBox="0 0 114 104">
+      <path class="ff-azul" d="M57 8 L102 32 L94 37 L57 18 L20 37 L12 32 Z"/>
+      <g class="ff-prata">
+        <rect x="48" y="29" width="7.5" height="7.5"/><rect x="58.5" y="29" width="7.5" height="7.5"/>
+        <rect x="48" y="39.5" width="7.5" height="7.5"/><rect x="58.5" y="39.5" width="7.5" height="7.5"/>
+      </g>
+      <path class="ff-azul" d="M9 41 L54 65 V76 L19 57.3 V68 L54 86.7 V97.5 L19 78.8 V100 L9 94.7 Z"/>
+      <path class="ff-prata" d="M105 41 L60 65 V76 L95 57.3 V68 L60 86.7 V97.5 L95 78.8 V100 L105 94.7 Z"/>
+    </symbol>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Ferreira & Ferreira Engenharia e Arquitetura — início">
+        <svg class="logo__mark" aria-hidden="true"><use href="#ff"/></svg>
+        <span class="logo__text">
+          <strong>Ferreira &amp; Ferreira</strong>
+          <small>Engenharia e Arquitetura</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#sobre">Quem somos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#contato" class="btn btn--sm">Fale conosco</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="tag"><span class="dot"></span> <span data-perfil="regiao"></span></p>
+          <h1>Do projeto à <span class="accent">chave na mão</span>, com segurança técnica.</h1>
+          <p class="hero__lead">
+            Um engenheiro civil e uma arquiteta trabalhando juntos no seu imóvel: projetos, interiores,
+            regularização na prefeitura, vistorias, laudos e obras. Tudo com responsabilidade técnica e
+            atendimento direto com quem assina.
+          </p>
+          <div class="hero__ctas">
+            <a href="#contato" class="btn">Solicitar orçamento</a>
+            <a href="#servicos" class="btn btn--ghost">Ver serviços</a>
+          </div>
+          <ul class="hero__meta">
+            <li><span data-perfil="crea"></span></li>
+            <li><span data-perfil="cau"></span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <svg class="hero__telhado" viewBox="0 0 114 40" aria-hidden="true"><path d="M57 8 L102 32 L94 37 L57 18 L20 37 L12 32 Z"/></svg>
+          <figure class="hero__foto">
+            <img src="img/hero-casa.jpg" alt="Projeto de residência contemporânea da Ferreira & Ferreira" width="1080" height="700" />
+          </figure>
+          <div class="hero__selo">
+            <svg aria-hidden="true"><use href="#ff"/></svg>
+            <span><strong>Projeto completo</strong>arquitetônico · interiores · legal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAIXA ===================== -->
+    <section class="faixa">
+      <div class="container faixa__grid">
+        <div><strong>CREA + CAU</strong><span>engenheiro e arquiteta responsáveis</span></div>
+        <div><strong>NBR 16747</strong><span>inspeção predial dentro da norma</span></div>
+        <div><strong>Prefeitura</strong><span>aprovação e regularização</span></div>
+        <div><strong>Financiamento</strong><span>consultoria para a Caixa (CEF)</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== QUEM SOMOS ===================== -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Quem somos</p>
+          <h2>Engenharia e arquitetura na mesma mesa</h2>
+          <p>
+            A Ferreira &amp; Ferreira nasceu da parceria entre o engenheiro civil Samuel Ferreira e a arquiteta Tainá Ferreira.
+            Juntos, cuidam do imóvel inteiro: do desenho da casa ao laudo técnico, da aprovação na prefeitura à obra pronta.
+          </p>
+        </div>
+
+        <div class="equipe">
+          <article class="pessoa sobre__texto">
+            <img src="img/equipe/samuel.jpg" alt="Samuel Ferreira, engenheiro civil" class="pessoa__foto" loading="lazy" />
+            <div>
+              <p class="pessoa__cargo">Engenheiro civil · <span data-perfil="crea"></span></p>
+              <h3>Samuel Ferreira</h3>
+              <p>Formado pela Universidade de Taubaté (UNITAU), é especialista em engenharia diagnóstica, laudos, vistorias e financiamento pela Caixa.</p>
+              <p class="pessoa__extra">Não dispensa um bom churrasco.</p>
+            </div>
+          </article>
+          <article class="pessoa sobre__texto">
+            <img src="img/equipe/taina.jpg" alt="Tainá Ferreira, arquiteta" class="pessoa__foto" loading="lazy" />
+            <div>
+              <p class="pessoa__cargo">Arquiteta · <span data-perfil="cau"></span></p>
+              <h3>Tainá Ferreira</h3>
+              <p>Especialista em projetos arquitetônicos, design de interiores e regularização de imóveis.</p>
+              <p class="pessoa__extra">Não recusa um café e é ex-atleta de tênis de mesa.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="section section--alt" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Serviços</p>
+          <h2>Tudo o que o seu imóvel precisa</h2>
+          <p>Para quem vai construir, reformar, comprar, vender ou regularizar.</p>
+        </div>
+        <div class="servicos">
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Projetos</h3>
+            <p>Projeto arquitetônico, projeto legal e acompanhamento até a aprovação na prefeitura.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M4 12h16v5H4zM6 17v3M18 17v3M6 12V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/></svg></div>
+            <h3>Design de interiores</h3>
+            <p>Ambientes pensados para a rotina da família, com layout, materiais e iluminação.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 13l2 2 4-4"/></svg></div>
+            <h3>Regularização de imóveis</h3>
+            <p>Construções e ampliações em dia na prefeitura, no cartório e na Receita. Atuação forte em Taubaté.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></div>
+            <h3>Vistorias</h3>
+            <p>Recebimento de imóvel novo, vistoria cautelar de vizinhança e vistorias para compra e venda.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+            <h3>Laudos técnicos</h3>
+            <p>Inspeção predial (NBR 16747), engenharia diagnóstica, laudo de reforma e emissão de ART.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M2 20h20M5 20V9l7-5 7 5v11"/><path d="M9 20v-5h6v5"/></svg></div>
+            <h3>Construção e reformas</h3>
+            <p>Execução e gerenciamento de obras, com orçamento, cronograma e acompanhamento técnico.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M8 21l4-14 4 14M6 21h12"/><circle cx="12" cy="3.5" r="1"/></svg></div>
+            <h3>Topografia e georreferenciamento</h3>
+            <p>Levantamentos planimétrico, planialtimétrico e altimétrico, além do georreferenciamento de áreas.</p>
+          </article>
+          <article class="servico">
+            <div class="servico__icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+            <h3>Financiamento imobiliário</h3>
+            <p>Consultoria e documentação técnica para financiar a construção ou a compra pela Caixa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRABALHOS ===================== -->
+    <section class="section" id="trabalhos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Trabalhos</p>
+          <h2>Um pouco do que fazemos</h2>
+          <p>Projetos, vistorias e serviços publicados no nosso Instagram. Clique para ver as imagens.</p>
+        </div>
+
+        <div class="filtros" role="tablist" aria-label="Filtrar trabalhos">
+          <button class="filtro is-active" data-filtro="todos" role="tab" aria-selected="true">Todos <span class="filtro__count" data-count-for="todos"></span></button>
+          <button class="filtro" data-filtro="projetos" role="tab" aria-selected="false">Projetos <span class="filtro__count" data-count-for="projetos"></span></button>
+          <button class="filtro" data-filtro="vistorias" role="tab" aria-selected="false">Vistorias e laudos <span class="filtro__count" data-count-for="vistorias"></span></button>
+          <button class="filtro" data-filtro="regularizacao" role="tab" aria-selected="false">Regularização <span class="filtro__count" data-count-for="regularizacao"></span></button>
+          <button class="filtro" data-filtro="obras" role="tab" aria-selected="false">Obras <span class="filtro__count" data-count-for="obras"></span></button>
+          <button class="filtro" data-filtro="topografia" role="tab" aria-selected="false">Topografia <span class="filtro__count" data-count-for="topografia"></span></button>
+        </div>
+
+        <div class="projetos" id="listaProjetos"></div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA ===================== -->
+    <section class="section section--azul" id="processo">
+      <div class="hero__grid hero__grid--azul" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Simples para você, técnico do nosso lado</h2>
+          <p>Você fala com quem vai assinar o projeto, do primeiro contato até a entrega.</p>
+        </div>
+        <ol class="processo">
+          <li class="etapa">
+            <span class="etapa__num">01</span>
+            <h3>Conversa</h3>
+            <p>Você conta pelo WhatsApp o que precisa: construir, reformar, regularizar ou vistoriar.</p>
+          </li>
+          <li class="etapa">
+            <span class="etapa__num">02</span>
+            <h3>Visita e levantamento</h3>
+            <p>Vamos até o imóvel ou terreno, medimos, fotografamos e conferimos a documentação.</p>
+          </li>
+          <li class="etapa">
+            <span class="etapa__num">03</span>
+            <h3>Proposta</h3>
+            <p>Orçamento claro, com escopo, prazo e o que cada etapa entrega.</p>
+          </li>
+          <li class="etapa">
+            <span class="etapa__num">04</span>
+            <h3>Projeto e aprovação</h3>
+            <p>Desenvolvemos o projeto ou o laudo, emitimos ART/RRT e cuidamos da prefeitura.</p>
+          </li>
+          <li class="etapa">
+            <span class="etapa__num">05</span>
+            <h3>Obra e entrega</h3>
+            <p>Acompanhamento técnico da execução até a chave na mão e o imóvel regularizado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS (aparece só se houver) ===================== -->
+    <section class="section section--alt" id="depoimentos" hidden>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Clientes</p>
+          <h2>Quem já confiou na Ferreira &amp; Ferreira</h2>
+        </div>
+        <div class="depoimentos" id="listaDepoimentos"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section section--alt" id="contato">
+      <div class="container contato">
+        <div class="contato__info">
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos tirar o seu projeto do papel?</h2>
+          <p>Mande uma mensagem contando o que você precisa. A gente responde com os próximos passos e o orçamento.</p>
+          <ul class="canais">
+            <li>
+              <a data-link="whatsapp" href="#" target="_blank" rel="noopener">
+                <span class="canal__icon"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg></span>
+                <span><small>WhatsApp</small><strong data-perfil="whatsappFormatado"></strong></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5512991008167" target="_blank" rel="noopener">
+                <span class="canal__icon"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg></span>
+                <span><small>WhatsApp</small><strong data-perfil="whatsapp2"></strong></span>
+              </a>
+            </li>
+            <li data-hide-empty="email">
+              <a data-link="email" href="#">
+                <span class="canal__icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+                <span><small>E-mail</small><strong data-perfil="email"></strong></span>
+              </a>
+            </li>
+            <li>
+              <a data-link="instagram" href="#" target="_blank" rel="noopener">
+                <span class="canal__icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span>
+                <span><small>Instagram</small><strong data-perfil="instagramArroba"></strong></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="formContato">
+          <div class="form__row">
+            <label>Seu nome
+              <input type="text" name="nome" required placeholder="Como podemos te chamar?" />
+            </label>
+            <label>Cidade
+              <input type="text" name="cidade" placeholder="Ex.: Taubaté" />
+            </label>
+          </div>
+          <label>O que você precisa?
+            <select name="servico">
+              <option>Projeto arquitetônico</option>
+              <option>Design de interiores</option>
+              <option>Regularização de imóvel</option>
+              <option>Vistoria de recebimento de imóvel novo</option>
+              <option>Inspeção predial / laudo técnico</option>
+              <option>Vistoria cautelar de vizinhança</option>
+              <option>Construção ou reforma</option>
+              <option>Topografia / georreferenciamento</option>
+              <option>Financiamento imobiliário</option>
+              <option>Outro</option>
+            </select>
+          </label>
+          <label>Conte um pouco mais
+            <textarea name="mensagem" rows="4" placeholder="Ex.: quero regularizar a ampliação da minha casa em Taubaté..."></textarea>
+          </label>
+          <button type="submit" class="btn btn--full">Enviar pelo WhatsApp</button>
+          <p class="form__hint">Ao enviar, o WhatsApp abre com a mensagem pronta.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__marca">
+        <svg aria-hidden="true"><use href="#ff"/></svg>
+        <div>
+          <strong>Ferreira &amp; Ferreira</strong>
+          <span>Engenharia e Arquitetura · <span data-perfil="crea"></span> · <span data-perfil="cau"></span></span>
+        </div>
+      </div>
+      <p>Para condomínios: <a href="../" class="footer__link">Obra Prima Engenharia →</a></p>
+      <p>© <span id="ano"></span> Ferreira &amp; Ferreira · <a href="#inicio" class="footer__link">Voltar ao topo ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a class="whats-float" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>
+  </a>
+
+  <!-- Modal do trabalho -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <button class="modal__close" data-close aria-label="Fechar">×</button>
+      <div class="modal__img" id="modalImg"></div>
+      <div class="modal__body">
+        <span class="status" id="modalStatus"></span>
+        <h3 id="modalTitulo"></h3>
+        <dl class="ficha" id="modalFicha"></dl>
+        <p id="modalDescricao"></p>
+        <div class="modal__ctas">
+          <a href="#contato" class="btn" data-close>Quero um orçamento</a>
+          <a href="#" class="btn btn--outline" id="modalInsta" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dados.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

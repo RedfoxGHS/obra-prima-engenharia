@@ -2,3 +2,7 @@
 node_modules/
 .DS_Store
 Thumbs.db
+
+# fotos brutas baixadas do Instagram (as usadas no site ficam em img/obras, img/equipe e ferreira/img)
+img/instagram-bruto/
+img/ferreira-bruto/
