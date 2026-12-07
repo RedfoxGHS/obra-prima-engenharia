@@ -8,7 +8,7 @@ const PERFIL = {
   empresaSub: "Engenharia",
   responsavel: "Samuel Ferreira",
   titulo: "Engenheiro Civil · Responsável técnico",
-  crea: "", // ex.: "CREA-SP 0000000000"
+  crea: "CREA 5071181225",
   regiao: "Vale do Paraíba e Litoral Norte — SP",
   whatsapp: "5512992490707", // só números: 55 + DDD + número
   email: "", // ex.: "contato@obraprimaeng.com.br"
